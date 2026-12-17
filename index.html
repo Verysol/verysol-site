@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verysol — AI automation, developer tools &amp; cloud infrastructure</title>
+<meta name="description" content="Verysol is an early-stage technology company building AI-powered automation, developer tools and cloud infrastructure.">
+<meta property="og:title" content="Verysol — Software that does the operational work">
+<meta property="og:description" content="AI-powered automation, developer tools and cloud infrastructure.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://verysol.net/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0d12'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2b45a'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#08090c;--panel:#0f1116;--line:#22262f;--text:#eef0f3;--muted:#989fac;--accent:#f2b45a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
+.logo i{width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 28px 6px #f2b45a40}
+.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.hero{position:relative;padding:112px 0 104px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero:before{content:"";position:absolute;inset:-72px 0 0;background:radial-gradient(600px 340px at 20% 30%,#f2b45a12,transparent 70%);pointer-events:none}
+.hero>*{position:relative;min-width:0}
+.eyebrow{font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(38px,5.4vw,62px);line-height:1.06;letter-spacing:-.035em;font-weight:600;margin:20px 0 22px}
+.lead{font-size:19px;color:var(--muted);max-width:540px}
+.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:10px;font-size:15px;font-weight:500;border:1px solid var(--line);transition:.2s}
+.btn:hover{border-color:#3a404d}
+.btn.p{background:var(--text);color:#08090c;border-color:var(--text)}
+.btn.p:hover{background:var(--accent);border-color:var(--accent)}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #0008}
+.term header{padding:11px 16px;border-bottom:1px solid var(--line);font:12px ui-monospace,Menlo,monospace;color:var(--muted)}
+.term pre{padding:20px;font:13px/1.85 ui-monospace,SFMono-Regular,Menlo,monospace;color:#c4cad4;overflow-x:auto}
+.term b{color:var(--accent);font-weight:400}
+section.s{padding:88px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.025em;font-weight:600;margin:14px 0 14px}
+.sub{color:var(--muted);max-width:600px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card small{font:12px ui-monospace,Menlo,monospace;color:var(--accent)}
+.card h3{font-size:19px;font-weight:550;letter-spacing:-.01em;margin:32px 0 9px}
+.card p{font-size:15px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:42px;border:1px solid var(--line);border-radius:14px}
+.steps div{padding:26px}
+.steps div+div{border-left:1px solid var(--line)}
+.steps strong{display:block;font-weight:550;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--muted)}
+.contact{text-align:center}
+.contact .sub{margin:auto}
+.mail{display:inline-block;margin-top:30px;font-size:clamp(21px,3.4vw,34px);letter-spacing:-.02em;border-bottom:1px solid var(--accent);padding-bottom:6px}
+.mail:hover{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:64px 0 72px}.grid,.steps{grid-template-columns:1fr}.steps div+div{border-left:0;border-top:1px solid var(--line)}.links a:not(:last-child){display:none}section.s{padding:64px 0}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <a class="logo" href="#"><i></i>Verysol</a>
+  <div class="links"><a href="#build">What we build</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+</nav>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Early-stage technology company</div>
+      <h1>Software that does the operational work.</h1>
+      <p class="lead">Verysol builds AI-powered automation, developer tools and the cloud infrastructure underneath them, so small teams can ship and run more with less overhead.</p>
+      <div class="cta"><a class="btn p" href="mailto:contact@verysol.net">Get in touch</a><a class="btn" href="#build">What we build</a></div>
+    </div>
+    <div class="term" aria-label="Illustrative workflow">
+      <header>workflow.yaml · illustrative</header>
+<pre><b>name</b>: release-notes
+<b>on</b>: repository.tag
+<b>steps</b>:
+  - collect: commits, issues
+  - draft:   model: auto
+  - verify:  tests, links
+  - review:  human_approval
+  - deploy:  edge
+<b>observe</b>:
+  - cost, latency, failures</pre>
+    </div>
+  </div>
+  <section class="s" id="build">
+    <div class="eyebrow">What we build</div>
+    <h2>Three layers, one system.</h2>
+    <p class="sub">We are developing our products as a connected stack: agents do the work, tooling keeps it inspectable, infrastructure keeps it running.</p>
+    <div class="grid">
+      <article class="card"><small>01</small><h3>AI-powered automation</h3><p>Agentic workflows for research, content and media processing, and internal operations, with human approval at the points that matter.</p></article>
+      <article class="card"><small>02</small><h3>Developer tools</h3><p>Orchestration, evaluation and observability for building with multiple AI models: task routing, shared context, run history and cost tracking.</p></article>
+      <article class="card"><small>03</small><h3>Cloud infrastructure</h3><p>Edge delivery, object storage, data pipelines and model inference, designed to stay portable across cloud providers and efficient at small scale.</p></article>
+    </div>
+  </section>
+  <section class="s" id="approach">
+    <div class="eyebrow">Approach</div>
+    <h2>Practical by default.</h2>
+    <div class="steps">
+      <div><strong>Deterministic first</strong><p>If an algorithm can do it reliably, it should. Models are reserved for the parts that need judgment.</p></div>
+      <div><strong>Human in control</strong><p>Automated work is reviewable and reversible. Consequential actions wait for approval.</p></div>
+      <div><strong>Measured</strong><p>Quality, latency and cost are tracked per workflow, so improvements can be verified.</p></div>
+    </div>
+  </section>
+  <section class="s contact" id="contact">
+    <div class="eyebrow">Contact</div>
+    <h2>Let’s talk.</h2>
+    <p class="sub">For partnerships, early access or anything about Verysol, write to us.</p>
+    <a class="mail" href="mailto:contact@verysol.net">contact@verysol.net</a>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Verysol</span><span>AI automation · Developer tools · Cloud infrastructure</span></div></footer>
+</body>
+</html>
