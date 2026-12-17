@@ -1,117 +1,110 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Verysol — AI automation, developer tools &amp; cloud infrastructure</title>
-<meta name="description" content="Verysol is an early-stage technology company building AI-powered automation, developer tools and cloud infrastructure.">
-<meta property="og:title" content="Verysol — Software that does the operational work">
-<meta property="og:description" content="AI-powered automation, developer tools and cloud infrastructure.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verysol — Automation you can inspect</title>
+<meta name="description" content="Verysol is an early-stage software company building AI automation, developer tools and cloud infrastructure for small engineering teams.">
+<meta name="theme-color" content="#f4f2e9">
+<meta property="og:title" content="Verysol — Automation you can inspect">
+<meta property="og:description" content="AI automation, developer tools and cloud infrastructure for small engineering teams.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://verysol.net/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0d12'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2b45a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%231e31c6'/%3E%3Cpath d='M8 11h6l6 17 6-17h6l-9 22h-6z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#08090c;--panel:#0f1116;--line:#22262f;--text:#eef0f3;--muted:#989fac;--accent:#f2b45a}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:auto;padding:0 24px}
-nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
-.logo i{width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 28px 6px #f2b45a40}
-.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-.links a:hover{color:var(--text)}
-.hero{position:relative;padding:112px 0 104px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.hero:before{content:"";position:absolute;inset:-72px 0 0;background:radial-gradient(600px 340px at 20% 30%,#f2b45a12,transparent 70%);pointer-events:none}
-.hero>*{position:relative;min-width:0}
-.eyebrow{font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-h1{font-size:clamp(38px,5.4vw,62px);line-height:1.06;letter-spacing:-.035em;font-weight:600;margin:20px 0 22px}
-.lead{font-size:19px;color:var(--muted);max-width:540px}
-.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
-.btn{padding:11px 20px;border-radius:10px;font-size:15px;font-weight:500;border:1px solid var(--line);transition:.2s}
-.btn:hover{border-color:#3a404d}
-.btn.p{background:var(--text);color:#08090c;border-color:var(--text)}
-.btn.p:hover{background:var(--accent);border-color:var(--accent)}
-.term{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #0008}
-.term header{padding:11px 16px;border-bottom:1px solid var(--line);font:12px ui-monospace,Menlo,monospace;color:var(--muted)}
-.term pre{padding:20px;font:13px/1.85 ui-monospace,SFMono-Regular,Menlo,monospace;color:#c4cad4;overflow-x:auto}
-.term b{color:var(--accent);font-weight:400}
-section.s{padding:88px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.025em;font-weight:600;margin:14px 0 14px}
-.sub{color:var(--muted);max-width:600px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
-.card small{font:12px ui-monospace,Menlo,monospace;color:var(--accent)}
-.card h3{font-size:19px;font-weight:550;letter-spacing:-.01em;margin:32px 0 9px}
-.card p{font-size:15px;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:42px;border:1px solid var(--line);border-radius:14px}
-.steps div{padding:26px}
-.steps div+div{border-left:1px solid var(--line)}
-.steps strong{display:block;font-weight:550;margin-bottom:6px}
-.steps p{font-size:15px;color:var(--muted)}
-.contact{text-align:center}
-.contact .sub{margin:auto}
-.mail{display:inline-block;margin-top:30px;font-size:clamp(21px,3.4vw,34px);letter-spacing:-.02em;border-bottom:1px solid var(--accent);padding-bottom:6px}
-.mail:hover{color:var(--accent)}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:64px 0 72px}.grid,.steps{grid-template-columns:1fr}.steps div+div{border-left:0;border-top:1px solid var(--line)}.links a:not(:last-child){display:none}section.s{padding:64px 0}}
+:root{color-scheme:light;--paper:#f4f2e9;--ink:#171a22;--muted:#50535a;--rule:#c4c3b8;--blue:#1e31c6;--light:#f5f5ff;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace;--g:clamp(20px,5vw,76px)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}h1,h2,h3,p,figure{margin:0}button,select{font:inherit}a{color:inherit;text-underline-offset:.25em}a:hover{color:var(--blue)}:focus-visible{outline:3px solid currentColor;outline-offset:5px}.wrap{width:min(100%,1512px);padding-inline:var(--g);margin:auto}.tag{font:600 .71rem/1.5 var(--mono);letter-spacing:.095em;text-transform:uppercase}.jump{position:absolute;top:0;left:1rem;padding:1rem;background:var(--paper);transform:translateY(-110%);z-index:2}.jump:focus{transform:none}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:77px;border-bottom:1px solid var(--ink);gap:16px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.055em;font-size:1.65rem;text-decoration:none;line-height:1}.mark{width:28px;height:28px;background:var(--blue);color:white;flex:none}.navlinks{display:flex;gap:clamp(12px,3vw,38px);align-items:center}.navlinks a{text-decoration:none}.navlinks a:hover{text-decoration:underline}.navcontact{border-bottom:1px solid currentColor;padding-block:4px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);gap:clamp(24px,4.2vw,68px);padding-block:clamp(42px,7vw,110px) clamp(40px,6vw,86px);align-items:center}.hero .tag{color:var(--blue)}h1,h2{font-weight:750;letter-spacing:-.045em;line-height:.98}h1{font-size:clamp(48px,6.65vw,108px);margin:20px 0 25px}.hero p{font-size:clamp(17px,1.5vw,22px);max-width:32ch;color:var(--muted)}.action{display:inline-flex;justify-content:space-between;align-items:center;gap:28px;margin-top:29px;background:var(--blue);color:white;text-decoration:none;padding:13px 16px;border:1px solid var(--blue);font-size:.89rem;font-weight:650}.action:hover{background:transparent;color:var(--blue)}.action span{font-size:1.15em}
+.plate{background:var(--blue);color:var(--light);border:1px solid var(--blue);padding:clamp(12px,2.1vw,29px);position:relative}.plate-head,.plate figcaption{display:flex;justify-content:space-between;gap:12px;font:500 clamp(.58rem,.9vw,.74rem)/1.4 var(--mono);letter-spacing:.035em}.plate-head{border-bottom:1px solid #a1adff80;padding-bottom:12px}.plate figcaption{border-top:1px solid #a1adff80;padding-top:12px}.plate svg{width:100%;height:auto;display:block}.plate .signal{animation:trace 9s linear infinite}@keyframes trace{to{stroke-dashoffset:-54}}@media(prefers-reduced-motion:reduce){.plate .signal{animation:none}}
+.section{border-top:1px solid var(--ink);padding-block:clamp(38px,6vw,82px)}.section-head{display:grid;grid-template-columns:minmax(120px,.42fr) minmax(0,1fr);gap:26px;align-items:start;margin-bottom:clamp(26px,4vw,54px)}.section-head .tag{color:var(--blue);padding-top:9px}.section h2,.contact h2{font-size:clamp(39px,5.4vw,80px)}.section-head p:not(.tag){max-width:53ch;margin-top:17px;color:var(--muted)}
+.ledger{border-top:1px solid var(--rule)}.ledger article{display:grid;grid-template-columns:minmax(120px,.42fr) minmax(0,1fr);gap:26px;border-bottom:1px solid var(--rule);padding:22px 0}.ledger .tag{color:var(--muted);padding-top:5px}.ledger .entry{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1fr);gap:20px}.ledger h3{font-size:clamp(21px,2.4vw,32px);letter-spacing:-.05em;line-height:1.12}.ledger p:not(.tag){max-width:46ch;color:var(--muted)}
+.demo{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);border:1px solid var(--ink)}.demo-left,.demo-right{min-width:0;padding:clamp(18px,3vw,36px)}.demo-left{border-right:1px solid var(--ink)}.demo-right{background:#161b35;color:#f4f5ff}.demo label{display:block;margin:16px 0 6px}.demo select{background:var(--paper);border:1px solid var(--ink);border-radius:0;color:var(--ink);padding:9px;width:100%}.input{font:.79rem/1.65 var(--mono);min-height:7.4em;margin:15px 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}.demo button{margin:0;cursor:pointer}.out-head{color:#c8d1ff;border-bottom:1px solid #a1adff66;padding-bottom:13px}.result{margin-top:14px;overflow-wrap:anywhere}.result h3{font:700 .9rem/1.55 var(--mono);margin-bottom:5px}.result ul{padding-left:1.2em;margin:8px 0}.result p,.result li{font-size:.94rem}.result .pass{color:#b4f2cd}.result .fail{color:#ffd3b0}.result .status{font:600 .73rem/1.5 var(--mono);margin-bottom:9px}.demo-note{margin-top:13px;color:var(--muted);font-size:.85rem}
+.contact{background:var(--blue);color:#fff;margin-top:clamp(14px,2vw,30px)}.contact-inner{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-block:clamp(30px,5vw,73px)}.contact .tag{margin-bottom:16px}.contact a{font-size:clamp(16px,2vw,25px);overflow-wrap:anywhere}.contact a:hover{color:#d2daff}footer .wrap{display:flex;justify-content:space-between;gap:15px;padding-block:20px;color:var(--muted)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:24px}.ledger .entry{grid-template-columns:1fr;gap:7px}}
+@media(max-width:700px){nav{min-height:62px}.brand{font-size:1.33rem}.mark{width:23px;height:23px}.navlinks{gap:12px;font-size:.68rem}.navcontact{display:none}.hero,.demo,.contact-inner{grid-template-columns:1fr}.hero{gap:32px}.demo-left{border-right:0;border-bottom:1px solid var(--ink)}.section-head,.ledger article{grid-template-columns:1fr;gap:8px}.section-head .tag,.ledger .tag{padding:0}.section-head p:not(.tag){margin-top:11px}.contact-inner{gap:17px}}
 </style>
 </head>
 <body>
-<nav class="wrap">
-  <a class="logo" href="#"><i></i>Verysol</a>
-  <div class="links"><a href="#build">What we build</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
-</nav>
-<main class="wrap">
-  <div class="hero">
-    <div>
-      <div class="eyebrow">Early-stage technology company</div>
-      <h1>Software that does the operational work.</h1>
-      <p class="lead">Verysol builds AI-powered automation, developer tools and the cloud infrastructure underneath them, so small teams can ship and run more with less overhead.</p>
-      <div class="cta"><a class="btn p" href="mailto:contact@verysol.net">Get in touch</a><a class="btn" href="#build">What we build</a></div>
-    </div>
-    <div class="term" aria-label="Illustrative workflow">
-      <header>workflow.yaml · illustrative</header>
-<pre><b>name</b>: release-notes
-<b>on</b>: repository.tag
-<b>steps</b>:
-  - collect: commits, issues
-  - draft:   model: auto
-  - verify:  tests, links
-  - review:  human_approval
-  - deploy:  edge
-<b>observe</b>:
-  - cost, latency, failures</pre>
-    </div>
-  </div>
-  <section class="s" id="build">
-    <div class="eyebrow">What we build</div>
-    <h2>Three layers, one system.</h2>
-    <p class="sub">We are developing our products as a connected stack: agents do the work, tooling keeps it inspectable, infrastructure keeps it running.</p>
-    <div class="grid">
-      <article class="card"><small>01</small><h3>AI-powered automation</h3><p>Agentic workflows for research, content and media processing, and internal operations, with human approval at the points that matter.</p></article>
-      <article class="card"><small>02</small><h3>Developer tools</h3><p>Orchestration, evaluation and observability for building with multiple AI models: task routing, shared context, run history and cost tracking.</p></article>
-      <article class="card"><small>03</small><h3>Cloud infrastructure</h3><p>Edge delivery, object storage, data pipelines and model inference, designed to stay portable across cloud providers and efficient at small scale.</p></article>
-    </div>
-  </section>
-  <section class="s" id="approach">
-    <div class="eyebrow">Approach</div>
-    <h2>Practical by default.</h2>
-    <div class="steps">
-      <div><strong>Deterministic first</strong><p>If an algorithm can do it reliably, it should. Models are reserved for the parts that need judgment.</p></div>
-      <div><strong>Human in control</strong><p>Automated work is reviewable and reversible. Consequential actions wait for approval.</p></div>
-      <div><strong>Measured</strong><p>Quality, latency and cost are tracked per workflow, so improvements can be verified.</p></div>
-    </div>
-  </section>
-  <section class="s contact" id="contact">
-    <div class="eyebrow">Contact</div>
-    <h2>Let’s talk.</h2>
-    <p class="sub">For partnerships, early access or anything about Verysol, write to us.</p>
-    <a class="mail" href="mailto:contact@verysol.net">contact@verysol.net</a>
-  </section>
+<a href="#main" class="jump">Skip to content</a>
+<header class="wrap"><nav aria-label="Main navigation">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M8 11h6l6 17 6-17h6l-9 22h-6z"/></svg>Verysol</a>
+<div class="navlinks tag"><a href="#build">What we build</a><a href="#workbench">Workbench</a><a class="navcontact" href="#contact">Contact ↗</a></div>
+</nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div><div class="tag">Independent software company</div><h1 id="hero-title">Automation<br>you can<br>inspect.</h1><p>Verysol builds AI automation, developer tools and cloud infrastructure for small engineering teams. See what ran, what changed and what still needs your approval.</p><a class="action" href="#workbench">Try a workflow <span aria-hidden="true">↘</span></a></div>
+<figure class="plate">
+<div class="plate-head"><span>VERYSOL / SYSTEMS DRAWING</span><span>FIG. 01</span></div>
+<svg viewBox="0 0 520 404" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">A release workflow with a review gate</title><desc id="diagram-desc">A repository event feeds into validation. Passing changes go to human review, then to a release. Failed checks send changes back for revision.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#c6d0ff" stroke-opacity=".21"/></pattern><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="m0 0 8 4-8 4z" fill="#eff1ff"/></marker></defs>
+<path d="M0 0h520v404H0z" fill="url(#grid)"/>
+<g fill="none" stroke="#eff1ff" stroke-width="1.5" marker-end="url(#arrow)"><path d="M90 100v99h88"/><path d="M318 200h42"/><path d="M428 231v72"/><path d="M249 231v92H90v-90" stroke-dasharray="5 4"/></g>
+<path class="signal" d="M90 100v99h86m142 1h40m70 31v70" fill="none" stroke="#ccff9e" stroke-width="3" stroke-dasharray="9 45"/>
+<g fill="#1e31c6" stroke="#eff1ff" stroke-width="1.5"><rect x="24" y="40" width="132" height="60"/><rect x="180" y="169" width="138" height="62"/><rect x="362" y="304" width="132" height="60"/></g>
+<rect x="362" y="169" width="132" height="62" fill="#dcfbc8"/>
+<g fill="#eff1ff" font-family="monospace" font-size="12" letter-spacing="1"><text x="37" y="61">01 / INPUT</text><text x="37" y="84" font-size="17">Repo event</text><text x="192" y="190">02 / CHECK</text><text x="192" y="214" font-size="17">Validation</text><text x="374" y="325">04 / OUTPUT</text><text x="374" y="348" font-size="17">Release</text><text x="103" y="309">REVISE</text></g>
+<g fill="#172675" font-family="monospace" font-size="12" letter-spacing="1"><text x="374" y="190">03 / GATE</text><text x="374" y="214" font-size="14" letter-spacing=".3">Human review</text></g>
+<g stroke="#c6d0ff" stroke-opacity=".62"><path d="M10 14h14m-7-7v14M496 14h14m-7-7v14M10 390h14m-7-7v14M496 390h14m-7-7v14"/></g>
+</svg>
+<figcaption><span>RELEASE WORKFLOW</span><span>INPUT → CHECK → REVIEW → OUTPUT</span></figcaption>
+</figure>
+</section>
+<section id="build" class="section" aria-labelledby="build-title">
+<div class="section-head"><p class="tag">01 / What we build</p><div><h2 id="build-title">From task to production.</h2><p>We’re building the workflows, tools and infrastructure needed to put automation to work without giving up control of the result.</p></div></div>
+<div class="ledger">
+<article><p class="tag">01 / Workflow</p><div class="entry"><h3>AI automation</h3><p>Turn raw inputs into drafts and structured outputs. Use models where judgment helps, fixed rules where it doesn’t, and review before publishing.</p></div></article>
+<article><p class="tag">02 / Tooling</p><div class="entry"><h3>Developer tools</h3><p>Route work across models, compare outputs on the same inputs, and keep a record of what ran, what failed and what it cost.</p></div></article>
+<article><p class="tag">03 / Runtime</p><div class="entry"><h3>Cloud infrastructure</h3><p>Build around job queues, object storage and edge delivery. Keep retries safe and capture enough context to debug a failed run.</p></div></article>
+</div></section>
+<section id="workbench" class="section" aria-labelledby="work-title">
+<div class="section-head"><p class="tag">02 / Workbench</p><div><h2 id="work-title">What stops a release?</h2><p>Try two sample inputs. The same rules turn repository changes into a reviewable draft or flag a change that’s missing its issue reference.</p></div></div>
+<div class="demo">
+<div class="demo-left"><div class="tag">Input / repository changes</div><label class="tag" for="sample">Sample input</label><select id="sample"><option value="clean">Ready for review</option><option value="missing">Missing issue reference</option></select><pre class="input" id="source">feat: retry failed exports [OPS-18]
+fix: preserve job history [OPS-21]
+chore: refresh dependencies</pre><button class="action" type="button" id="run">Run checks <span aria-hidden="true">→</span></button></div>
+<div class="demo-right"><div class="tag out-head">Output / review gate</div><div class="result" id="result" aria-live="polite" aria-atomic="true"><p>Run the checks to see the output.</p></div></div>
+</div><p class="demo-note">This demo runs in your browser on sample data. It calls no AI model and publishes nothing.</p><noscript><p class="demo-note">Enable JavaScript to run the sample checks.</p></noscript>
+</section>
 </main>
-<footer><div class="wrap"><span>© 2026 Verysol</span><span>AI automation · Developer tools · Cloud infrastructure</span></div></footer>
+<section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="tag">03 / Contact</p><h2 id="contact-title">Talk to Verysol.</h2></div><a href="mailto:contact@verysol.net">contact@verysol.net <span aria-hidden="true">↗</span></a></div></section>
+<footer><div class="wrap tag"><span>© 2026 Verysol</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+(() => {
+  const samples = {
+    clean: ['feat: retry failed exports [OPS-18]', 'fix: preserve job history [OPS-21]', 'chore: refresh dependencies'],
+    missing: ['feat: retry failed exports [OPS-18]', 'fix: preserve job history', 'chore: refresh dependencies']
+  };
+  const select = document.querySelector('#sample');
+  const source = document.querySelector('#source');
+  const result = document.querySelector('#result');
+  const element = (name, text, className) => {
+    const el = document.createElement(name);
+    el.textContent = text;
+    if (className) el.className = className;
+    return el;
+  };
+  select.addEventListener('change', () => {
+    source.textContent = samples[select.value].join('\n');
+    result.replaceChildren(element('p', 'Input changed. Run the checks to see the output.'));
+  });
+  document.querySelector('#run').addEventListener('click', () => {
+    const changes = source.textContent.trim().split('\n').filter(line => /^(feat|fix): /.test(line));
+    const missing = changes.filter(line => !/ \[[A-Z]+-\d+\]$/.test(line));
+    if (missing.length) {
+      const list = element('ul', '');
+      missing.forEach(line => list.append(element('li', line)));
+      result.replaceChildren(element('p', 'BLOCKED · MISSING ISSUE REFERENCE', 'status fail'), element('h3', 'Add an issue ID to each product change.'), list);
+    } else {
+      const list = element('ul', '');
+      changes.forEach(line => {
+        const [kind, detail] = line.split(': ');
+        list.append(element('li', `${kind === 'feat' ? 'Added' : 'Fixed'} — ${detail}`));
+      });
+      result.replaceChildren(element('p', 'CHECKS PASSED · AWAITING REVIEW', 'status pass'), element('h3', 'Draft release notes'), list, element('p', 'Nothing has been published.'));
+    }
+  });
+})();
+</script>
 </body>
 </html>
